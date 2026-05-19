@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/museum_db
+    username: postgres
+    password: password
+
+dev:
+  jwt:
+    secret: "dev-secret-key-for-testing-only!"
